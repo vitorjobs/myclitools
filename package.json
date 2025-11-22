@@ -1,0 +1,12 @@
+{
+  "name": "my-nodejs-cli",
+  "version": "1.0.0",
+  "description": "CLI para criar estrutura inicial e módulos em Node.js",
+  "bin": {
+    "meucli": "./bin/index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "inquirer": "^9.0.0"
+  }
+}
